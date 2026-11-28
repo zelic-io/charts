@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   cloudflare-zero-trust-operator:
   - apiVersion: v2
+    appVersion: 0.8.0
+    created: "2026-11-28T16:32:09.729749649Z"
+    description: Operator for managing Cloudflare Zero Trust settings
+    digest: b4de3e0a91416a5412b4d13ce6abe0b7591fd20fa96d48e8a796a11f421b9752
+    home: https://github.com/bojanzelic/cloudflare-zero-trust-operator
+    name: cloudflare-zero-trust-operator
+    type: application
+    urls:
+    - https://github.com/zelic-io/charts/releases/download/cloudflare-zero-trust-operator-0.8.0/cloudflare-zero-trust-operator-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v2
     appVersion: 0.7.1
     created: "2025-01-13T12:13:37.508945702Z"
     description: Operator for managing Cloudflare Zero Trust settings
@@ -239,4 +250,4 @@ entries:
     urls:
     - https://github.com/zelic-io/charts/releases/download/cloudflare-zero-trust-operator-0.0.2/cloudflare-zero-trust-operator-0.0.2.tgz
     version: 0.0.2
-generated: "2025-01-13T12:13:37.509398417Z"
+generated: "2026-11-28T16:32:09.729927972Z"
